@@ -9,24 +9,25 @@ Automated Weather Logger. Logs Temperature,Humidity,Wind speed, Pressure and Air
 ## 📊 Current Conditions
 
 <!-- DATA-START -->
-**Last updated:** `2026-12-04 01:30:38 UTC`
+**Last updated:** `2026-12-04 02:30:38 UTC`
 
 | Metric | Value |
 |---|---|
-| 🌡️ Temperature | 11.9 °C |
-| 💧 Humidity | 96 % |
+| 🌡️ Temperature | 13.1 °C |
+| 💧 Humidity | 92 % |
 | 🌧️ Rain (last hr) | 0.0 mm |
-| 💨 Wind Speed | 4.3 km/h |
-| 🧭 Wind Direction | 303° |
-| 🔵 Pressure | 991.8 hPa |
-| 🌫️ AQI (US) | 203 — Very Unhealthy 🟣 |
-| PM2.5 | 105.2 µg/m³ |
-| PM10 | 105.9 µg/m³ |
+| 💨 Wind Speed | 4.6 km/h |
+| 🧭 Wind Direction | 291° |
+| 🔵 Pressure | 992.8 hPa |
+| 🌫️ AQI (US) | 198 — Unhealthy 🔴 |
+| PM2.5 | 116.4 µg/m³ |
+| PM10 | 116.9 µg/m³ |
 
 <details><summary>Last 24 readings</summary>
 
 | Time (UTC) | Temp °C | Rain mm | AQI | Wind km/h | Humidity % |
 |---|---|---|---|---|---|
+| 2026-12-04 02:30:38 | 13.1 | 0.0 | 198 | 4.6 | 92 |
 | 2026-12-04 01:30:38 | 11.9 | 0.0 | 203 | 4.3 | 96 |
 | 2026-12-04 00:30:46 | 11.9 | 0.0 | 209 | 4.2 | 96 |
 | 2026-12-03 23:30:41 | 12.8 | 0.0 | 214 | 5.5 | 95 |
@@ -50,7 +51,6 @@ Automated Weather Logger. Logs Temperature,Humidity,Wind speed, Pressure and Air
 | 2026-12-03 04:30:38 | 19.4 | 0.0 | 263 | 1.5 | 71 |
 | 2026-12-03 02:30:37 | 14.2 | 0.0 | 263 | 4.1 | 90 |
 | 2026-12-03 01:30:47 | 12.6 | 0.0 | 264 | 2.7 | 96 |
-| 2026-12-02 23:30:39 | 13.2 | 0.0 | 264 | 1.3 | 94 |
 
 </details>
 <!-- DATA-END -->
